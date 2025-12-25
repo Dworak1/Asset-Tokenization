@@ -1,0 +1,420 @@
+{
+  "manifestVersion": "3.2",
+  "admin": {
+    "address": "0xeBfcCBfc8eBa4Bd2d035C0D75C3F12569e357175",
+    "txHash": "0xc866d8f26ccbdaeaabb1663e0f94176e51f0b3648ea646df179f0ec5f08726e9"
+  },
+  "proxies": [
+    {
+      "address": "0x48F0A74C37F882B7B0Ea98e3bb9c1E783baDA7dc",
+      "txHash": "0x3b1a78046b6552483cf4198eb281ad3329d156004177a6d94403862c039571f5",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xaFbD806F9Fb9272D97e75B0807Be6A63742A79Ca",
+      "txHash": "0xe21734cae777133fa783077acbaf46122bc57b1ee406aeac402fa85613e669b9",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xa8601ded15c3160d4Ad7fA52e07B8954B7bFA9b2",
+      "txHash": "0x2d35aac686426013032a1c5d1d555689c4e4ba9c1758f34976e2156f5a2de730",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x9BfBd6a0640065FED81404cfA2240a88E0F1df85",
+      "txHash": "0xb7f84cb9e4b8c3c4f7c750e12d9713101ce1287eaab803457c2eca1a6dafecc3",
+      "kind": "transparent"
+    },
+    {
+      "address": "0x41c5BCcf42C4D90Ea87752666559410BBE1324e2",
+      "txHash": "0x36f712743f2f5be166c16fe99130d63ea15ca1f3fb8af59efc9c7b29443ba81a",
+      "kind": "transparent"
+    },
+    {
+      "address": "0xD26c530B880f2c641b87bD5E2AD66c2E6B907dE9",
+      "txHash": "0x3662eaa052efef23ba6b0643b01320662ddae6b2a818cf6ef52a94ae217ea742",
+      "kind": "transparent"
+    }
+  ],
+  "impls": {
+    "b737aca8e4f3f407bf7499e44239afd608e551c54ee49961d589c4759ff801b2": {
+      "address": "0xD087729373cD65646aE4fF1429aE9499714e1234",
+      "txHash": "0x58dcb36b7f49697e83f1fd619fc133504c83ea7e70a99f5ecd10eb87b3c123bd",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "contract": "LandAsset",
+            "label": "lands",
+            "type": "t_mapping(t_uint256,t_struct(Land)6751_storage)",
+            "src": "project:/contracts/landAsset.sol:18"
+          },
+          {
+            "contract": "LandAsset",
+            "label": "nextLandId",
+            "type": "t_uint256",
+            "src": "project:/contracts/landAsset.sol:19"
+          }
+        ],
+        "types": {
+          "t_mapping(t_uint256,t_struct(Land)6751_storage)": {
+            "label": "mapping(uint256 => struct LandAsset.Land)"
+          },
+          "t_uint256": {
+            "label": "uint256"
+          },
+          "t_struct(Land)6751_storage": {
+            "label": "struct LandAsset.Land",
+            "members": [
+              {
+                "label": "location",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "coordinates",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "area",
+                "type": "t_uint256"
+              },
+              {
+                "label": "exists",
+                "type": "t_bool"
+              }
+            ]
+          },
+          "t_string_storage": {
+            "label": "string"
+          },
+          "t_bool": {
+            "label": "bool"
+          },
+          "t_address": {
+            "label": "address"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)"
+          },
+          "t_uint64": {
+            "label": "uint64"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC1155": [
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:27"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_operatorApprovals",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:29"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_uri",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:32"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73"
+            }
+          ]
+        }
+      }
+    },
+    "072d84a173859dea7cca8ec41a3be8222cb7919aa07df3a19acd9e525c48d660": {
+      "address": "0x945E355aE6a80E9316Be98014Bd473A24389D384",
+      "txHash": "0x4348e1b06be2c0a0a2bf3f1d7edcd0c55d6866bbe00d06d30edb0bf12d8cf092",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "contract": "LandAsset",
+            "label": "lands",
+            "type": "t_mapping(t_uint256,t_struct(Land)6753_storage)",
+            "src": "project:/contracts/landAsset.sol:18"
+          },
+          {
+            "contract": "LandAsset",
+            "label": "nextLandId",
+            "type": "t_uint256",
+            "src": "project:/contracts/landAsset.sol:19"
+          },
+          {
+            "contract": "LandAsset",
+            "label": "usedCoordinates",
+            "type": "t_mapping(t_string_memory_ptr,t_bool)",
+            "src": "project:/contracts/landAsset.sol:20"
+          }
+        ],
+        "types": {
+          "t_mapping(t_uint256,t_struct(Land)6753_storage)": {
+            "label": "mapping(uint256 => struct LandAsset.Land)"
+          },
+          "t_uint256": {
+            "label": "uint256"
+          },
+          "t_struct(Land)6753_storage": {
+            "label": "struct LandAsset.Land",
+            "members": [
+              {
+                "label": "location",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "coordinates",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "area",
+                "type": "t_uint256"
+              },
+              {
+                "label": "exists",
+                "type": "t_bool"
+              }
+            ]
+          },
+          "t_string_storage": {
+            "label": "string"
+          },
+          "t_bool": {
+            "label": "bool"
+          },
+          "t_mapping(t_string_memory_ptr,t_bool)": {
+            "label": "mapping(string => bool)"
+          },
+          "t_address": {
+            "label": "address"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)"
+          },
+          "t_uint64": {
+            "label": "uint64"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC1155": [
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:27"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_operatorApprovals",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:29"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_uri",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:32"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73"
+            }
+          ]
+        }
+      }
+    },
+    "42978cfd9d42474e5f911a99c4d5fd305c23288f9b021191190e3444be037a65": {
+      "address": "0x9713eC8109F91fcF265AD9Dd5B9a4FEbf8029186",
+      "txHash": "0xfe82ed1fcae35c9d5684ecd04973135b09dba9eb8711f47a618811d71c2f0ad8",
+      "layout": {
+        "solcVersion": "0.8.21",
+        "storage": [
+          {
+            "contract": "LandAsset",
+            "label": "lands",
+            "type": "t_mapping(t_uint256,t_struct(Land)6757_storage)",
+            "src": "project:/contracts/landAsset.sol:19"
+          },
+          {
+            "contract": "LandAsset",
+            "label": "nextLandId",
+            "type": "t_uint256",
+            "src": "project:/contracts/landAsset.sol:20"
+          },
+          {
+            "contract": "LandAsset",
+            "label": "usedCoordinates",
+            "type": "t_mapping(t_string_memory_ptr,t_bool)",
+            "src": "project:/contracts/landAsset.sol:21"
+          }
+        ],
+        "types": {
+          "t_mapping(t_uint256,t_struct(Land)6757_storage)": {
+            "label": "mapping(uint256 => struct LandAsset.Land)"
+          },
+          "t_uint256": {
+            "label": "uint256"
+          },
+          "t_struct(Land)6757_storage": {
+            "label": "struct LandAsset.Land",
+            "members": [
+              {
+                "label": "location",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "coordinates",
+                "type": "t_string_storage"
+              },
+              {
+                "label": "area",
+                "type": "t_uint256"
+              },
+              {
+                "label": "exists",
+                "type": "t_bool"
+              },
+              {
+                "label": "owners",
+                "type": "t_array(t_address)4_storage"
+              }
+            ]
+          },
+          "t_string_storage": {
+            "label": "string"
+          },
+          "t_bool": {
+            "label": "bool"
+          },
+          "t_array(t_address)4_storage": {
+            "label": "address[4]"
+          },
+          "t_address": {
+            "label": "address"
+          },
+          "t_mapping(t_string_memory_ptr,t_bool)": {
+            "label": "mapping(string => bool)"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)"
+          },
+          "t_uint64": {
+            "label": "uint64"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC1155": [
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:27"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_operatorApprovals",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:29"
+            },
+            {
+              "contract": "ERC1155Upgradeable",
+              "label": "_uri",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC1155/ERC1155Upgradeable.sol:32"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
